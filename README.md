@@ -7,7 +7,7 @@
 在知会应用里「模板库」面板的搜索框直接填：
 
 ```text
-{{SECRET_tfy4nb7q}}/zhihui-templates
+Qing000-Star/zhihui-templates
 ```
 
 或者填 `zhihui-templates` 关键词搜索到这个仓库，点「查看模板」，再点「导入」或「全部导入」。
@@ -80,7 +80,7 @@
 ## 与其他仓库的关系
 
 - 应用与下载：https://zhihui.deed.page/
-- 应用源码/产品页仓库：`{{SECRET_tfy4nb7q}}/zhihui-site`（私有）
+- 应用源码/产品页仓库：`Qing000-Star/zhihui-site`（私有）
 - 本仓库只放模板，不包含应用代码或安装包。
 
 ## 许可
