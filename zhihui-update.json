@@ -2,6 +2,6 @@
   "versionCode": 25,
   "versionName": "4.7.0",
   "size": 3494922,
-  "sha256": "f308bbe5a1fbf768e5b0e97922aefc655cac93d0bdaa6fb78b85517fb4fc52e6",
+  "sha256": "7c4a639ac9cb06458fff5a11402a28ce1d8a5ed353cb5e8b8341dc6ed11f9a5b",
   "notes": "应用内更新：由用户主动检查，下载后校验 SHA-256 与签名，再调起系统安装器；模板查询仍保持默认拒绝联网。"
 }
